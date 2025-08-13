@@ -1,0 +1,60 @@
+/* Container */
+div {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  padding: 20px 30px;
+  border-radius: 8px;
+  /* Removed box-shadow to avoid ghosting */
+  /* box-shadow: 0 4px 12px rgb(0 0 0 / 0.1); */
+}
+
+/* Header */
+h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* List reset */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* List items */
+li {
+  background: #fff;
+  margin-bottom: 12px;
+  padding: 12px 15px;
+  border-radius: 6px;
+  /* Removed box-shadow to avoid ghosting */
+  /* box-shadow: 0 2px 6px rgb(0 0 0 / 0.05); */
+  transition: transform 0.15s ease-in-out;
+}
+
+/* Hover effect */
+li:hover {
+  transform: translateX(8px);
+}
+
+/* Bold user name */
+li strong {
+  color: #007acc;
+}
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  div {
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 1.5em;
+  }
+
+  li {
+    padding: 10px;
+    font-size: 0.9em;
+  }
+}
